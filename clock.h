@@ -1,3 +1,5 @@
+#ifndef clock_h
+#define clock_h
 #include <NTPClient.h>
 #include <WiFiUdp.h>
 //time variables
@@ -16,4 +18,4 @@ int showAlarmMinutes(){
   int alarmMinutes = (alarm_hour*60)+alarm_minute;
   return alarmMinutes;
 }
-
+#endif

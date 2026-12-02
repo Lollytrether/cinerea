@@ -29,26 +29,42 @@ Switch switchState = Switch(5);
 bool clockState;
 wifi_connect();
 
+void putInRangeMinutes(){
+  if (remainderMinutes>=60 && increase.pushed()){
+        remainderMinutes = 0
+      } 
+      else if (remainderMinutes <= 0 && decrease.pushed()){
+        remainderMinutes = 1500
+      }
+}
+void putInRangeHours(){
+  if (remainderMinutes>=60 && increase.pushed()){
+        remainderMinutes = 0
+      } 
+      else if (remainderMinutes <= 0 && decrease.pushed()){
+        remainderMinutes = 1500
+      }
+}
 timeClient.begin();
 int switchToClock(){
     //To do: Figure out how to compare the real time to alarm time 
     //Untested/ am assuming that it returns only hours
     // If it doesn't I'll convert it to hours
     display_minute =timeClient.getFormattedTime();
-    display_hour = display_minute % 60; 
+    display_hour = display_minute / 60; 
     screen.print(display_hour,";", display_minute);
     clockState= true;
-    return display_minute
+    return display_minute;
   }
 
 int switchToAlarm(){
-    showAlarmMinutes()
-    int alarmHours= alarmMinutes/60
-    int remainderMinutes = alarmMinutes % 60
-    screen.print("ALARM MODE")
-    screen.print(alarmHours,":", remainderMinutes)
-    clockState = false
-    return alarmMinutes
+    showAlarmMinutes();
+    int alarmHours= alarmMinutes/60;
+    int remainderMinutes = alarmMinutes % 60;
+    screen.print("ALARM MODE");
+    screen.print(alarmHours,":", remainderMinutes);
+    clockState = false;
+    return alarmMinutes;
   }
 void setup() {
   //Not much use to serial communication as I don't have access to a physical ESP32
@@ -96,15 +112,17 @@ void loop() {
   void changeState(){
     if (clockState == true){
       switchToAlarm();
-      //Maybe add usage of ok button
-      if (alarmMinutes>=1500 && increase.pushed()){
-        alarmMinutes = 0
-      } 
-      else if (alarmMinutes <= 0 && decrease.pushed()){
-        alarmMinutes = 1500
+      //Enabling changing of alarm time, might add holding for incrementing by more than one
+      if (increase.pushed()) remainderMinutes+=1;
+      if (decreased.pushed()) remainderMinutes-=1;
+      putInRangeMinutes();
+      screen.print(alarmHours,":", remainderMinutes);
+      if (ok.pushed()){
+        if (increase.pushed()) alarmHours+=1;
+        if (decreased.pushed()) alarmHours-=1;
+        putInRangeHours();
+        screen.print(alarmHours,":", remainderMinutes);
       }
-      if (increase.pushed()) alarmMinutes+=1;
-      if (decreased.pushed()) alarmMinutes-=1;
     }
     else{
       switchToClock();
