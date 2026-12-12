@@ -1,6 +1,5 @@
 # cinerea
 The project name was something I come up with on the spot, mainly chose this as my first project because I don't get up on time. I was going to do a robotic arm but I decided that would be too hard as a first project. That might be my third or fifth project. 
-![Cinerea Front 3d Model](<Images/Final Render front.png>)
 
 Contents:
 Schematics- PCB Design 
@@ -18,8 +17,8 @@ Gallery:
 
 
 BOM
-| Item |  |  |  | Source | Price | Shipping | Tax | Total | Link |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Item |  |  |  | Source | Price | Shipping | Tax  | Total  | Link |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Huaneng TMB12A05 buzzer |  |  |  | LCSC | 0.9 | — | — | 0.9 | https://www.lcsc.com/product-detail/C96093.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Samtec TS-108-T-AA 8-pin header |  |  |  | LCSC | 2.84 | — | — | 2.84 | https://www.lcsc.com/product-detail/C20381670.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Seeed XIAO ESP32-C3 (102010672) |  |  |  | LCSC | 11.65 | — | — | 11.65 | https://www.lcsc.com/product-detail/C48405120.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -30,7 +29,7 @@ BOM
 | LCSC shipping |  |  |  | LCSC | — | 7.09 | — | 7.09 | — |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Custom PCB |  |  |  | JLCPCB | 3.98 | 1.49 | — | 5.47 | — |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-
+[Markdown_Table_Generator](https://www.tablesgenerator.com/markdown_tables)
 
 
 Note: the most of my time recorded on lapse has been on tinkercad
@@ -39,5 +38,5 @@ the specific esp32. I have had to rewire the PCB 3 times, first was sort of an "
 
 
 Sources:
-[Blare]https://blare.hackclub.com/index.html
-[HEofOttoman]https://github.com/HEofOttoman/Wind-Waker-Alarm
+[Blare](https://blare.hackclub.com/index.html)
+[HEofOttoman](https://github.com/HEofOttoman/Wind-Waker-Alarm)
