@@ -39,4 +39,4 @@ the specific esp32. I have had to rewire the PCB 3 times, first was sort of an "
 
 Sources:
 [Blare](https://blare.hackclub.com/index.html)
-[HEofOttoman](https://github.com/HEofOttoman/Wind-Waker-Alarm)
+[HEofOttoman](https://github.com/HEofOttoman)
