@@ -17,18 +17,19 @@ Gallery:
 
 
 BOM
-| Item |  |  |  | Source | Price | Shipping | Tax  | Total  | Link |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Huaneng TMB12A05 buzzer |  |  |  | LCSC | 0.9 | — | — | 0.9 | https://www.lcsc.com/product-detail/C96093.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Samtec TS-108-T-AA 8-pin header |  |  |  | LCSC | 2.84 | — | — | 2.84 | https://www.lcsc.com/product-detail/C20381670.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Seeed XIAO ESP32-C3 (102010672) |  |  |  | LCSC | 11.65 | — | — | 11.65 | https://www.lcsc.com/product-detail/C48405120.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gateron switches (K9, 4 pcs) |  |  |  | AliExpress | 3.97 | — | — | 3.97 | https://www.aliexpress.com/item/1005012575472464.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Solder wire, rosin-core 1 mm, 50 g |  |  |  | AliExpress | 2.54 | — | — | 2.54 | https://www.aliexpress.com/item/1005013667815194.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| YF-RMA-223 solder paste / flux, 20 cc |  |  |  | AliExpress | 2.79 | — | — | 2.79 | https://www.aliexpress.com/item/1005012651591468.html |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| AliExpress tax |  |  |  | AliExpress | — | — | 1.15 | 1.15 | — |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LCSC shipping |  |  |  | LCSC | — | 7.09 | — | 7.09 | — |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Custom PCB |  |  |  | JLCPCB | 3.98 | 1.49 | — | 5.47 | — |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Item | Source | Price | Shipping | Tax  | Total  | Link |
+|---|---|---|---|---|---|---|
+| Huaneng TMB12A05 buzzer | LCSC | 0.9 | - | - | 0.9 | https://www.lcsc.com/product-detail/C96093.html |
+| Samtec TS-108-T-AA 8-pin header | LCSC | 2.84 | - | - | 2.84 | https://www.lcsc.com/product-detail/C20381670.html |
+| Seeed XIAO ESP32-C3 (102010672) | LCSC | 11.65 | - | - | 11.65 | https://www.lcsc.com/product-detail/C48405120.html |
+| Gateron switches (K9, 4 pcs) | AliExpress | 3.97 | - | - | 3.97 | https://www.aliexpress.com/item/1005012575472464.html |
+| Solder wire, rosin-core 1 mm, 50 g | AliExpress | 2.54 | - | - | 2.54 | https://www.aliexpress.com/item/1005013667815194.html |
+| YF-RMA-223 solder paste / flux, 20 cc | AliExpress | 2.79 | - | - | 2.79 | https://www.aliexpress.com/item/1005012651591468.html |
+| AliExpress tax | AliExpress | - | - | 1.15 | 1.15 | - |
+| LCSC shipping | LCSC | - | 7.09 | - | 7.09 | - |
+| Custom PCB | JLCPCB | 3.98 | 1.49 | - | 5.47 | - |
+| Total | - | - | - | - | 38.4 | - |
+
 [Markdown_Table_Generator](https://www.tablesgenerator.com/markdown_tables)
 
 
@@ -39,4 +40,4 @@ the specific esp32. I have had to rewire the PCB 3 times, first was sort of an "
 
 Sources:
 [Blare](https://blare.hackclub.com/index.html)
-[HEofOttoman](https://github.com/HEofOttoman)
+[HEofOttoman](https://github.com/HEofOttoman/Wind-Waker-Alarm)
