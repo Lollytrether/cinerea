@@ -10,6 +10,8 @@ Future Features:
 Custom alarm sounds with possible GUI
 Wireless Communication- Probably not Bluetooth due to security concerns, NFC?
 
+CAD link:
+https://cad.onshape.com/documents/122de0b78c24cd674284f477/w/6eef66c05ea3d9eb6685a2bb/e/67e646107709454cad47c925?renderMode=0&uiState=6b1fd643a7c1ee616eafa8f5
 
 Gallery:
 ![Final Render Back](<Images/Final render back.png>) ![Final Render Top](<Images/Final Render top.png>) ![Keycap -](<Images/Keycap -.png>) ![Keycap +](<Images/Keycap +.png>) ![Keycap back](<Images/Keycap back.png>) ![Keycap Cycle](<Images/Keycap change state.png>) ![Keycap pencil](<Images/Keycap edit.png>) ![PCB Board Layout and Wiring](<Images/PCB Board.png>) ![PCB Model Back](<Images/PCB Render Back.png>) ![PCB Model Front](<Images/PCB Render front.png>) ![PCB Schematic](<Images/PCB SCH.png>)
