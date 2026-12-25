@@ -27,18 +27,20 @@ Gallery:
 
 
 BOM
-| Item | Source | Price | Shipping | Tax  | Total  | Link |
-| Huaneng TMB12A05 buzzer | LCSC | 0.9 | - | - | 0.9 | https://www.lcsc.com/product-detail/C96093.html |
-| Seeed XIAO ESP32-C3 (102010672) | LCSC | 11.65 | - | - | 11.65 | https://www.lcsc.com/product-detail/C48405120.html |
+| Item | Source | Price | Shipping | Tax | Total | Link |
+| :--- | :--- | ---: | ---: | ---: | ---: | :--- |
+| Huaneng TMB12A05 buzzer | LCSC | 0.90 | - | - | 0.90 | https://www.lcsc.com/product-detail/C96093.html |
+| Seeed XIAO nRF52840 (102010672) | LCSC | 11.65 | - | - | 11.65 | https://www.lcsc.com/product-detail/C48405120.html |
 | OUTEMU GTMX switches (Low blue clicky, 10 pcs) | AliExpress | 3.68 | - | - | 3.68 | https://www.aliexpress.com/item/1005012126808698.html |
-| ANENG Solder wire| AliExpress | 1.9 | - | - | 1.9 | https://www.aliexpress.com/item/1005012350707823.html |
-|TENSTAR ROBO (2.4 in) TFT | AliExpress | 0.97 | - | - | 0.97 | https://www.aliexpress.com/item/1005006175220737.html |
-| Dupont Wire Male to Male (10cm, 8P)| AliExpress |3.72 | - | - | 3.72| https://www.aliexpress.com/item/1005004635090978.html|
+| ANENG Solder wire | AliExpress | 1.90 | - | - | 1.90 | https://www.aliexpress.com/item/1005012350707823.html |
+| TENSTAR ROBO (2.4 in) TFT | AliExpress | 0.97 | - | - | 0.97 | https://www.aliexpress.com/item/1005006175220737.html |
+| Dupont Wire Male to Male (10cm, 8P) | AliExpress | 3.72 | - | - | 3.72 | https://www.aliexpress.com/item/1005004635090978.html |
 | AliExpress tax | AliExpress | - | - | 1.56 | 1.56 | - |
 | LCSC shipping | LCSC | - | 7.09 | - | 7.09 | - |
 | Custom PCB | JLCPCB | 3.98 | 1.49 | - | 5.47 | - |
-| Case and keycaps 3d print | Printing Legion | 3.25 | 7.6 | - | 10.85 | - |
-| Total | - | - | - | - | 38.4 | - |
+| Case and keycaps 3d print | Printing Legion | 3.25 | 7.60 | - | 10.85 | - |
+| **Total** | **-** | **30.05** | **16.18** | **1.56** | **47.79** | **-** |
+
 
 [Markdown_Table_Generator](https://www.tablesgenerator.com/markdown_tables)
 
