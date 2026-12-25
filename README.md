@@ -12,22 +12,32 @@ Wireless Communication- Probably not Bluetooth due to security concerns, NFC?
 
 
 Gallery:
-![Final Render Back](<Images/Final render back.png>) ![Final Render Top](<Images/Final Render top.png>) ![Keycap -](<Images/Keycap -.png>) ![Keycap +](<Images/Keycap +.png>) ![Keycap back](<Images/Keycap back.png>) ![Keycap Cycle](<Images/Keycap change state.png>) ![Keycap pencil](<Images/Keycap edit.png>) ![PCB Board Layout and Wiring](<Images/PCB Board.png>) ![PCB Model Back](<Images/PCB Render Back.png>) ![PCB Model Front](<Images/PCB Render front.png>) ![PCB Schematic](<Images/PCB SCH.png>)
-
+![Final Render back](<Images/Final render back.png>)
+![Final Render top](<Images/Final Render top.png>)
+![Keycap -](<Images/Keycap -.png>)
+![Keycap +](<Images/Keycap +.png>)
+![Keycap back](<Images/Keycap back.png>)
+![Keycap change state](<Images/Keycap change state.png>)
+![Keycap edit](<Images/Keycap edit.png>)
+![PCB Board](<Images/PCB Board.png>)
+![PCB Render back](<Images/PCB Render back.png>)
+![PCB Render front](<Images/PCB Render front .png>)
+![PCB Sch](<Images/PCB SCH.png>)
+![Wire diagram updated](<Images/Wire diagram with TFT.png>)
 
 
 BOM
 | Item | Source | Price | Shipping | Tax  | Total  | Link |
-|---|---|---|---|---|---|---|
 | Huaneng TMB12A05 buzzer | LCSC | 0.9 | - | - | 0.9 | https://www.lcsc.com/product-detail/C96093.html |
-| Samtec TS-108-T-AA 8-pin header | LCSC | 2.84 | - | - | 2.84 | https://www.lcsc.com/product-detail/C20381670.html |
 | Seeed XIAO ESP32-C3 (102010672) | LCSC | 11.65 | - | - | 11.65 | https://www.lcsc.com/product-detail/C48405120.html |
-| Gateron switches (K9, 4 pcs) | AliExpress | 3.97 | - | - | 3.97 | https://www.aliexpress.com/item/1005012575472464.html |
-| Solder wire, rosin-core 1 mm, 50 g | AliExpress | 2.54 | - | - | 2.54 | https://www.aliexpress.com/item/1005013667815194.html |
-| YF-RMA-223 solder paste / flux, 20 cc | AliExpress | 2.79 | - | - | 2.79 | https://www.aliexpress.com/item/1005012651591468.html |
-| AliExpress tax | AliExpress | - | - | 1.15 | 1.15 | - |
+| OUTEMU GTMX switches (Low blue clicky, 10 pcs) | AliExpress | 3.68 | - | - | 3.68 | https://www.aliexpress.com/item/1005012126808698.html |
+| ANENG Solder wire| AliExpress | 1.9 | - | - | 1.9 | https://www.aliexpress.com/item/1005012350707823.html |
+|TENSTAR ROBO (2.4 in) TFT | AliExpress | 0.97 | - | - | 0.97 | https://www.aliexpress.com/item/1005006175220737.html |
+| Dupont Wire Male to Male (10cm, 8P)| AliExpress |3.72 | - | - | 3.72| https://www.aliexpress.com/item/1005004635090978.html|
+| AliExpress tax | AliExpress | - | - | 1.56 | 1.56 | - |
 | LCSC shipping | LCSC | - | 7.09 | - | 7.09 | - |
 | Custom PCB | JLCPCB | 3.98 | 1.49 | - | 5.47 | - |
+| Case and keycaps 3d print | Printing Legion | 3.25 | 7.6 | - | 10.85 | - |
 | Total | - | - | - | - | 38.4 | - |
 
 [Markdown_Table_Generator](https://www.tablesgenerator.com/markdown_tables)
