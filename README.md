@@ -43,7 +43,7 @@ BOM
 
 
 [Markdown_Table_Generator](https://www.tablesgenerator.com/markdown_tables)
-
+Onshape link: https://cad.onshape.com/documents/122de0b78c24cd674284f477/w/6eef66c05ea3d9eb6685a2bb/e/ac4e533a9a7fa4020c9c2012?renderMode=0&uiState=6b2ea2d3c8be9fe00095847f
 
 Note: the most of my time recorded on lapse has been on tinkercad
 As for what I have been doing, I tried using Altium Designer (it's industry standard) and ultimately failed after trying to find
